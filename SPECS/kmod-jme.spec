@@ -18,8 +18,8 @@
 
 
 Name:             kmod-%{pkg}
-Version:          5.2
-Release:          4%{?dist}
+Version:          5.6
+Release:          1%{?dist}
 Summary:          JMicron JMC2x0 PCI-E Gigabit Ethernet (%{pkg}) driver
 
 License:          GPLv2
@@ -149,6 +149,9 @@ fi
 
 
 %changelog
+* Wed Sep 22 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 5.6-1
+- Update to v5.6 (09a46c7260b9)
+
 * Wed Sep 15 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 5.2-4
 - Rebuild for 4.18.0-305.19.1.el8_4
 
