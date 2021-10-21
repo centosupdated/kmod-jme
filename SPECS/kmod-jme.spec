@@ -1,6 +1,6 @@
 %global pkg jme
 
-%global kernel_version 4.18.0-338.el8
+%global kernel_version 4.18.0-348.el8
 
 %global _use_internal_dependency_generator 0
 %global __find_requires /usr/lib/rpm/redhat/find-requires
@@ -19,7 +19,7 @@
 
 Name:             kmod-%{pkg}
 Version:          5.6
-Release:          3%{?dist}
+Release:          4%{?dist}
 Summary:          JMicron JMC2x0 PCI-E Gigabit Ethernet (%{pkg}) driver
 
 License:          GPLv2
@@ -123,6 +123,9 @@ fi
 
 
 %changelog
+* Thu Oct 21 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 5.6-4
+- Rebuild for 4.18.0-348.el8
+
 * Wed Sep 29 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 5.6-3
 - Rebuild for 4.18.0-338.el8
 
