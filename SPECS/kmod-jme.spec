@@ -1,5 +1,7 @@
 %global pkg jme
 
+%global driver_version 4.18.0-211.el8
+
 %global kernel_version 4.18.0-348.el8
 
 %global _use_internal_dependency_generator 0
@@ -18,14 +20,14 @@
 
 
 Name:             kmod-%{pkg}
-Version:          5.6
-Release:          4%{?dist}
+Version:          4.18.0.211
+Release:          1%{?dist}
 Summary:          JMicron JMC2x0 PCI-E Gigabit Ethernet (%{pkg}) driver
 
 License:          GPLv2
 URL:              https://www.kernel.org/
 
-Source0:          %{pkg}-%{version}.tar.xz
+Source0:          %{pkg}-%{driver_version}.tar.xz
 
 ExclusiveArch:    x86_64 aarch64
 
@@ -61,7 +63,7 @@ This driver supports Gigabit Ethernet adapters based on the JMC2x0 chipsets.
 
 
 %prep
-%autosetup -p1 -n %{pkg}-%{version}
+%autosetup -p1 -n %{pkg}-%{driver_version}
 
 
 %build
@@ -123,11 +125,6 @@ fi
 
 
 %changelog
-* Thu Oct 21 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 5.6-4
-- Rebuild for 4.18.0-348.el8
-
-* Wed Sep 29 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 5.6-3
-- Rebuild for 4.18.0-338.el8
-
-* Tue Sep 28 2021 Peter Georg <peter.georg@physik.uni-regensburg.de> - 5.6-2
-- Convert to kABI tracking kmod package (kernel >= 4.18.0-315.el8)
+* Wed Jan 12 2022 Kmods SIG <sig-kmods@centosproject.org> - 4.18.0.211-1
+- Switch to EL kernel source and versioning
+- kABI tracking kmod package (kernel >= 4.18.0-348.el8)
