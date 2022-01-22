@@ -21,7 +21,7 @@
 
 Name:             kmod-%{pkg}
 Version:          4.18.0.240
-Release:          1%{?dist}
+Release:          2%{?dist}
 Summary:          JMicron JMC2x0 PCI-E Gigabit Ethernet (%{pkg}) driver
 
 License:          GPLv2
@@ -29,7 +29,7 @@ URL:              https://www.kernel.org/
 
 Source0:          %{pkg}-%{driver_version}.tar.xz
 
-ExclusiveArch:    x86_64 aarch64
+ExclusiveArch:    x86_64 aarch64 ppc64le
 
 BuildRequires:    elfutils-libelf-devel
 BuildRequires:    gcc
@@ -125,6 +125,9 @@ fi
 
 
 %changelog
+* Sat Jan 22 2022 Peter Georg <peter.georg@physik.uni-regensburg.de> - 4.18.0.240-2
+- Enable ppc64le
+
 * Wed Jan 12 2022 Kmods SIG <sig-kmods@centosproject.org> - 4.18.0.240-1
 - Switch to EL kernel source and versioning
 - kABI tracking kmod package (kernel >= 4.18.0-348.el8)
