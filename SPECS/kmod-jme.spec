@@ -121,7 +121,7 @@ fi
 %files
 %defattr(644,root,root,755)
 /lib/modules/%{kernel_version}.%{_arch}
-%license COPYING
+%license LICENSES
 
 
 %changelog
